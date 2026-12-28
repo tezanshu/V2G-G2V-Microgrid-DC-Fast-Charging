@@ -2,10 +2,6 @@
 
 A **MATLAB/Simulink & Simscape Electrical R2025a** simulation project modeling bidirectional **Vehicle-to-Grid (V2G)** and **Grid-to-Vehicle (G2V)** power transfer in a micro-grid using a Level-3 **DC fast charging station** (`250 kVA`, `1.5 kV` DC bus, `480 V / 60 Hz` AC bus).
 
-Based on:
-- **Base Paper (`docs/Basepaper.pdf`):** F. M. Shakeel and O. P. Malik, *"Vehicle-To-Grid Technology in a Micro-grid Using DC Fast Charging Architecture,"* 2019 IEEE Canadian Conference of Electrical and Computer Engineering (CCECE), pp. 1–4.
-- **Reference Video:** https://youtu.be/Mzd7rxWRlf0
-
 ---
 
 ## System Parameters (Exact Basepaper Dialog Values)
