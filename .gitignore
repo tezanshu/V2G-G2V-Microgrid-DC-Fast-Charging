@@ -1,0 +1,8 @@
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+.DS_Store
+._*
+*.log
